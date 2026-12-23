@@ -1,0 +1,45 @@
+{
+  "name": "egsyrob",
+  "version": "2.0.0",
+  "description": "EgsyRob — Roblox Multi-Session Hub (Electron + Win32)",
+  "main": "main.js",
+  "author": "clone",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "dependencies": {
+    "koffi": "^2.16.4"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.local.egsyrob",
+    "productName": "EgsyRob",
+    "files": [
+      "main.js",
+      "preload.js",
+      "win32.js",
+      "renderer/**",
+      "assets/icon.png",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "**/*.node",
+      "node_modules/koffi/**"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.png",
+      "signAndEditExecutable": false,
+      "artifactName": "Egsyrob.exe"
+    }
+  },
+  "allowScripts": {
+    "koffi@2.16.4": true,
+    "electron@33.4.11": true
+  }
+}
