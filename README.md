@@ -3,6 +3,11 @@
 Aplikasi multi-instance Roblox untuk Windows (Electron + Win32 via koffi).
 Satu exe portable, tanpa license/HWID gate — klik dua kali langsung jalan.
 
+📖 **Panduan lengkap** (download exe, cara mengambil & memasang cookie
+`.ROBLOSECURITY`, menjalankan multi-instance, tips hemat RAM, troubleshooting):
+[TUTORIAL.md](TUTORIAL.md) — exe siap pakai juga tersedia di
+[Releases](https://github.com/executive50/EgsyRob/releases).
+
 ## Menjalankan
 
 1. Build exe portable: `npm run dist` → hasil di `dist\Egsyrob.exe` (atau jalankan dev: `npm start`).
